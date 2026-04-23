@@ -1,0 +1,14 @@
+CRIM → Crime rate per area
+ZN → % of large residential land
+INDUS → Industrial area proportion
+CHAS → Near river (1 = yes, 0 = no)
+NOX → Pollution level
+RM → Average number of rooms
+AGE → % of old houses
+DIS → Distance to job centers
+RAD → Highway accessibility index
+TAX → Property tax rate
+PTRATIO → Student-teacher ratio
+B → Demographic index
+LSTAT → % of lower-income population
+PRICE → House price (target variable)
